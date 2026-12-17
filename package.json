@@ -1,0 +1,8 @@
+{
+  "name": "gem-quest-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gem Quest web shop and verified purchase delivery API",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
